@@ -1,6 +1,7 @@
 # Build cloudinary AI powered SAAS
 
 **Project is Build using NextJS, cloudinary, Prisma, NeonDB and Daisy UI**
+<img width="1917" height="928" alt="image" src="https://github.com/user-attachments/assets/5b3f7fde-f93f-4a17-b9fd-9c737b5f70a5" />
 
 ## Prerequisites
 
